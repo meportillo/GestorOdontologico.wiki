@@ -2,7 +2,7 @@
 Home
 ## Documentación de Arquitectura:
 
-## ![](https://lh4.googleusercontent.com/cheUlJyzL_9AHkaLgxc8v5DCQpX0TzdEKS4EsiDa-CIlbV4mC7zI3dtvvCM2GoXp827qMV9Bn4Uu3mY=w1356-h657)
+## ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/arquitectura.png)
 
 ### Back End
 
@@ -16,7 +16,7 @@ Utilizamos angularJS para modelar la vista que utilizara el cliente, para comuni
 
 A continuación se describe un diagrama de un caso de uso utilizado en el modelo al momento de guardar los datos del paciente:
 
-![Caso de Uso Alta de Paciente](https://lh6.googleusercontent.com/RRR5hsVJIMm5SAX5j5XDCoBocj5M1mhm5VjpV2Hg99vH4Og3s4DKJvSWgCR5cGw0art_dmKxaop_2EE=w1366-h628-rw)
+![Caso de Uso Alta de Paciente](https://github.com/meportillo/GestorOdontologico/blob/master/images/arquitecturaGestorOdontologico.png)
 
 **Paso 1:**
 El usuario ingresa en los inputs los datos del paciente a almacenar.
