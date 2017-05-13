@@ -50,12 +50,12 @@ Se redireccionará a la parte de edición de datos.
 
 ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/entrega1-5.png)
 
-Para editar los datos deberá clickear el botón “edit”; luego podrá modificar los dato y el odontograma.
+Para editar los datos deberá clickear el botón “edit”; luego podrá modificar los datos y el odontograma.
 
 
 
 ** 3 - Obras Sociales **
-Se implemento el mapeo de y toda la parte de servicios, osea el back completo.
+Se implementó el mapeo de obras sociales y toda la parte de servicios, o sea el back completo.
 
 3.1 Crear
 
@@ -64,7 +64,7 @@ Solo podrá guardar una nueva obra social cuando el usuario complete los datos n
 ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/entrega1-6.png)
 
 
-Se notificar el resultado en la parte superior derecha.
+Se notificará el resultado en la parte superior derecha.
 
 ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/entrega1-7.png)
 
