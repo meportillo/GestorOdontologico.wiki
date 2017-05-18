@@ -14,4 +14,4 @@ En la grilla con las obras sociales disponibles, primero debe presionar el botó
 
 2.1 se agrego la parte de turnos en el modelo.
 
-![](https://github.com/meportillo/GestorOdontologico/blob/master/images/entrega2-1.png)
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/UML%20tip%20-%20Entrega%202.png)
