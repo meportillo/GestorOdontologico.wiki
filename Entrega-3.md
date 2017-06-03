@@ -32,4 +32,6 @@ NOTA: primero el turno debe estar guardado.
 
 Caso exitoso.
 
+Casos de uso
 
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-7.png)
