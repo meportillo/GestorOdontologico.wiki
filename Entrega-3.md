@@ -9,6 +9,11 @@ El usuario podrá visualizar los turnos asignados por año/mes/semana/día en la
 
 A su vez, clickeando sobre el año/mes podrá visualizar la descripción de los turnos.
 
+Visita
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-5.png)
+
+
 Vista semanal.
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-1.png)
 
@@ -37,8 +42,6 @@ Caso exitoso:
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-eliminacionTurno.png)
 
 Caso Fallido:
-
-![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-5.png)
 
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-6-2.png)
 
