@@ -9,7 +9,7 @@ El usuario podrá visualizar los turnos asignados por año/mes/semana/día en la
 
 A su vez, clickeando sobre el año/mes podrá visualizar la descripción de los turnos.
 
-Visita
+Vista Anual
 
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-5.png)
 
