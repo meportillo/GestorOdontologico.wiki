@@ -32,7 +32,15 @@ Se puede agregar una descripción del turno.
 Para eliminar el turno, el usuario deberá clickear el botón “Eliminar”. La aplicación notificará el resultado en la parte superior derecha.
 NOTA: primero el turno debe estar guardado.
 
-Caso exitoso.
+Caso exitoso:
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-eliminacionTurno.png)
+
+Caso Fallido:
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-5.png)
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-6-2.png)
 
 Casos de uso
 
