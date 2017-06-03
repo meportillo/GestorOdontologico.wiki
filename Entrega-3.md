@@ -16,6 +16,8 @@ Vista diaria.
 
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-2.png)
 
+
+
 1.1 Crear turno.
 
 Para agregar un turno, se debe ingresar día y horario de inicio y finalización.
@@ -35,3 +37,8 @@ Caso exitoso.
 Casos de uso
 
 ![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-7.png)
+
+
+Turnos:
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/UML%20tip%20-%20Entrega%202.png)
