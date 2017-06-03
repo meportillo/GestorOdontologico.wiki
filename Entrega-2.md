@@ -10,7 +10,7 @@ En la grilla con las obras sociales disponibles, primero debe presionar el botó
 
 ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/entrega1-8.png)
 
-DIAGRAMA DE CASOS DE USOS:
+DIAGRAMA DE CASOS DE USO:
 
 ![](https://github.com/meportillo/GestorOdontologico/blob/master/images/TIP%20-%20casos-de-USOS-Entrega-2.png)
 
