@@ -50,7 +50,7 @@ Caso Fallido:
 
 Casos de uso
 
-![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/Entrega3-7.png)
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/CasosDeUsos-E3.png)
 
 
 Turnos:
