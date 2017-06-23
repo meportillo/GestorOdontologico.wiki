@@ -22,4 +22,12 @@ En la parte inferior de la vista de turnos podrán visualizarse.
 
 //TODO poner imagen
 
+Casos de uso
+
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/CasoDeUso3-arreglado.png)
+
+
+Turnos:
+
+![](https://raw.githubusercontent.com/meportillo/GestorOdontologico/master/images/UML%20tip%20-%20Entrega%202.png)
 
