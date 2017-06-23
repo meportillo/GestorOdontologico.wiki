@@ -11,16 +11,15 @@ El sistema solicitará los datos mínimos(nombre, apellido y dni) para crear una
 
 En el caso que falle/sea exitoso, se notificará en la parte superior derecha de la imagen. Como por ejemplo:
 
-//TODO poner imagen
-
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/Entrega4-2.PNG)
 
 2 - Modificacion/Actualizacion de turno
  
 Para modificar un turno, se debe modificar día y horario de inicio y finalización
 En la parte inferior de la vista de turnos podrán visualizarse.
  
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/Entrega4-3.PNG)
 
-//TODO poner imagen
 
 Casos de uso
 
