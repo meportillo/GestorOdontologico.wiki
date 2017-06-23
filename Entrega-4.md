@@ -23,7 +23,7 @@ En la parte inferior de la vista de turnos podrán visualizarse.
 
 Casos de uso
 
-![](https://github.com/meportillo/GestorOdontologico/blob/master/images/CasoDeUso3-arreglado.png)
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/Entrega4-CasosDeUso.png)
 
 
 Turnos:
