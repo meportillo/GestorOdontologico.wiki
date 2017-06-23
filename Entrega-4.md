@@ -1,7 +1,25 @@
 
-#Casos de uso
+Casos de uso
  
 Turnos.
  
 1 - Creación de historias clínicas desde la vista turnos.
 El sistema solicitará los datos mínimos(nombre, apellido y dni) para crear una historia clínica.
+
+//TODO poner imagen
+
+
+En el caso que falle/sea exitoso, se notificará en la parte superior derecha de la imagen. Como por ejemplo:
+
+//TODO poner imagen
+
+
+2 - Modificacion/Actualizacion de turno
+ 
+Para modificar un turno, se debe modificar día y horario de inicio y finalización
+En la parte inferior de la vista de turnos podrán visualizarse.
+ 
+
+//TODO poner imagen
+
+
