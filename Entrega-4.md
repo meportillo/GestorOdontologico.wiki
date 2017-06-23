@@ -6,7 +6,7 @@ Turnos.
 1 - Creación de historias clínicas desde la vista turnos.
 El sistema solicitará los datos mínimos(nombre, apellido y dni) para crear una historia clínica.
 
-//TODO poner imagen
+![](https://github.com/meportillo/GestorOdontologico/blob/master/images/Entrega4-1.PNG)
 
 
 En el caso que falle/sea exitoso, se notificará en la parte superior derecha de la imagen. Como por ejemplo:
