@@ -78,7 +78,7 @@ this.agregarPaciente= function(pacienteParam){
 
 **Paso 3:**
 
-Se hace una petición http Con un POST desde  el metodo agregarPaciente del service al _PacienteRest.java_ del Backend que implementa el metodo _crearPaciente(datosPaciente)_, que parsea los datos recibidos crea al paciente y hace un delegate a un _PacienteService.java_.  
+Se hace una petición http con un POST desde  el metodo agregarPaciente del service al _PacienteRest.java_ del Backend que implementa el método _crearPaciente(datosPaciente)_, que parsea los datos recibidos, crea al paciente y hace un delegate a un _PacienteService.java_.  
 
 ```java
 	@POST
@@ -102,7 +102,8 @@ Se hace una petición http Con un POST desde  el metodo agregarPaciente del serv
 
 
 **Paso 4:**
-Delegate desde _PacienteRest.java_ a _PacienteService.java_ que hereda de _GenericService<Paciente>_ que se encarga de manejar la transacción con la anotacion _@Transaccional_ y vuelve a hacer un delegate a otra objeto java que es instancia de la clase _PacienteRepository.java_
+Delegate desde _PacienteRest.java_ a _PacienteService.java_ que hereda de _GenericService<Paciente>_ que se encarga de manejar la transacción con la anotación _@Transaccional_ y vuelve a hacer un delegate a otro objeto java que es instancia de la clase _PacienteRepository.java_
+
 ```java
 
 	@Transactional
@@ -114,6 +115,7 @@ Delegate desde _PacienteRest.java_ a _PacienteService.java_ que hereda de _Gener
 **Paso 5:**
 Llamada al método _save(paciente)_ que hereda de la clase _HibernateGenericDAO<Paciente>_ que implementa la interfaz _GenericRepository<Paciente>_ 
 Método de la clase abstracta _HibernateGenericDAO<T>_ de la cual hereda _PacienteRepository.java_:
+
 ```java
 
         public void save(final T entity) {
@@ -139,17 +141,16 @@ El objeto instancia de la clase _PacienteRepository.java_ retorna el resultado d
 
 
 **Paso 9:**
-_PacienteService.java_ le devuelve el resultado y la ejecución al método _crearPaciente(datosPaciente)_ de la clase _PacienteRest.java_ y este dependiendo si fue ok o hubo algún error retorna un objecto _Response_ con el resultado de la operación, como se describió en el método anteriormente.
+_PacienteService.java_ le devuelve el resultado y la ejecución al método _crearPaciente(datosPaciente)_ de la clase _PacienteRest.java_ y éste dependiendo si fue ok o hubo algún error retorna un objecto _Response_ con el resultado de la operación, como se describió en el método anteriormente.
  
 
 **Paso 10:**
-Se retorna al Cliente el Response desde _PacienteRest.java_ al _pacienteService.js_ que llamara a la funcion _mySucces(response)_ o _myError(response)_ dependiendo del resultado de la operacion
+Se retorna al Cliente el Response desde _PacienteRest.java_ al _pacienteService.js_ que llamará a la función _mySucces(response)_ o _myError(response)_ dependiendo del resultado de la operación.
 
 
 **Paso 11:**
-Se devuelve el control de ejecucion en el cliente al agregar _agregarPacienteCtrl_.
+Se devuelve el control de ejecución en el cliente al agregar _agregarPacienteCtrl_.
 
 
 **Paso 12:**
-Se muesta al usuario el resultado con un popup (de tipo toaster) si se pudo agregar en forma correcta o hubo algun error.
- 
+Se muestra al usuario el resultado con un popup (de tipo toaster) si se pudo agregar en forma correcta o hubo algún error.
