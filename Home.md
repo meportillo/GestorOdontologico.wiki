@@ -6,13 +6,13 @@ Home
 
 ### Back End
 
-Para modelar el sistema utilizamos Java 8,  para poder persistirlo utilizamos Spring - Hibernate, como motor de bases de datos MySql Server.
+Para modelar el sistema utilizamos Java 8, para poder persistirlo utilizamos Spring - Hibernate, como motor de bases de datos MySql Server.
 El sistema expone servicios REST para interactuar con el cliente,.
-Estos servicios moderan la información como objetos JSON, en el caso que sea necesario necesitamos modelar los objetos del negocio como DTO’s. 
+Estos servicios modelan la información como objetos JSON, en el caso que sea necesario necesitamos modelar los objetos del negocio como DTO’s. 
 
 ### Front end
 
-Utilizamos angularJS para modelar la vista que utilizara el cliente, para comunicarse con el dominio, usamos  servicios rest provisto por el dominio.
+Utilizamos AngularJS para modelar la vista que utilizará el cliente, para comunicarse con el dominio, usamos  servicios REST provistos por el dominio.
 
 A continuación se describe un diagrama de un caso de uso utilizado en el modelo al momento de guardar los datos del paciente:
 
@@ -53,6 +53,7 @@ Una vez que se llamo desde el controller al servicio desde la funcion guardarPac
 
 Parte Cliente
 _-pacienteService.js:_ es el encargado de manejar los pedidos por http en forma asincrónica.
+
 ```javascript
 this.agregarPaciente= function(pacienteParam){
 	
